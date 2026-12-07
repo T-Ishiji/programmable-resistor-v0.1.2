@@ -1,0 +1,20 @@
+{
+    "name": "programmable-resistor",
+    "version": "0.1.2",
+    "description": "Programmable Resistor v0.1 for micro:bit (MCP4017, 10 kΩ + 1.5 kΩ)",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "main.ts",
+        "README.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true,
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "blocksprj"
+}
